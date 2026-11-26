@@ -40,6 +40,7 @@ public class EngineeringPoint {
         return y;
     }
 
+// calcualtion sa distance and slope  using the given formulas (distance formula and slope formula).
     // calculates and returns the distance between the current point and another point.
     public double calculateDistance(EngineeringPoint point) {
         double x = point.getX() - this.x;
